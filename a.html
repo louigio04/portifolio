@@ -1,0 +1,37 @@
+<html>
+<body>
+      <style>
+                  .box {
+                        width: 300px;
+                        height: 300px;
+                        background-color: red;
+                        margin-left: 0;
+                        margin-right: 0;
+                  }
+
+                  .animEsquerda {
+                        transition: 1s;
+                        margin-left: 400px;
+                        background-color: blueviolet;
+                  }
+
+                  .animDsquerda {
+                        transition: 1s;
+                        margin-right: 400px;
+                        background-color: rgb(255, 0, 0);
+                  }
+                  
+      </style>
+      <div class="box"></div>
+      <script>
+            var box = document.querySelector('.box');
+            box.addEventListener('click', () => {
+                  box.classList.add('animEsquerda');
+                        setTimeout(()=>{
+                              box.classList.remove('animEsquerda')
+                              box.classList.add('animDsquerda');
+                        },2000)
+            })
+      </script>
+</body>
+</html>
